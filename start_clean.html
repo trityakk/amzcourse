@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Старт на Amazon · 2026</title>
+<meta name="description" content="Практичний курс Amazon FBA для українців. Від реєстрації до першого продажу за 8–12 тижнів. 167 сторінок, 47 шаблонів, AI воркфлоу.">
+<meta property="og:title" content="Старт на Amazon · 2026">
+<meta property="og:description" content="Практичний курс Amazon FBA для українців. Від реєстрації до першого продажу за 8–12 тижнів.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://startamazon.com.ua/">
+<meta property="og:image" content="https://startamazon.com.ua/hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Старт на Amazon · 2026">
+<meta name="twitter:description" content="Практичний курс Amazon FBA для українців. 167 сторінок практики.">
+<meta name="twitter:image" content="https://startamazon.com.ua/hero.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d12'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='11' fill='%23F0B429'>SNA</text></svg>">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Inter:wght@400;500;600&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0d0d12;--bg2:#13131a;--bg3:#1a1a24;
+  --g:#F0B429;--g2:#f7c95a;
+  --glow:rgba(240,180,41,0.09);--gborder:rgba(240,180,41,0.22);
+  --text:#edeae2;--muted:#68656e;--muted2:#9a96a4;
+  --border:rgba(255,255,255,0.07);--light:#f4f1eb;
+  --border-light:rgba(0,0,0,0.08);--text-dark:#1a1a1a;--radius:16px;
+}
+html{scroll-behavior:smooth}
+#curriculum,#faq-section,#pricing,#author,#reviews{scroll-margin-top:0px}
+#pricing,#curriculum,#faq-section,#author,#reviews{}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:70px}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:none}
+.d1{transition-delay:.07s}.d2{transition-delay:.14s}.d3{transition-delay:.21s}.d4{transition-delay:.28s}.d5{transition-delay:.35s}
+
+.progress-bar{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--g),var(--g2));z-index:9999;width:0}
+
+/* TICKER (від Cursor — динамічніше за статичну strip) */
+@media(max-width:768px){
+  .ticker{font-size:8px !important;padding:5px 0 !important;letter-spacing:.5px !important}
+  .ticker-inner{font-size:8px !important}
+}
+.ticker{background:var(--bg2);border-bottom:1px solid var(--border);color:var(--muted2);font-size:10px;letter-spacing:1.2px;padding:7px 0;overflow:hidden;white-space:nowrap;position:relative}
+.ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker-unit{display:inline-flex;align-items:center;padding-right:0;flex-shrink:0}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ticker-sep{margin:0 18px;opacity:.25}
+
+/* NAV — зберігаємо кнопку купити */
+nav{padding:14px 48px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--border);background:rgba(13,13,18,0.94);backdrop-filter:blur(20px);position:sticky;top:0;z-index:100}
+.nav-logo{font-family:'Unbounded',sans-serif;font-size:13px;font-weight:700;color:var(--text);text-decoration:none;transition:opacity .2s;flex-shrink:0}
+.nav-logo:hover{opacity:.7}
+.nav-logo-img{display:inline-flex;align-items:center;flex-shrink:0;-webkit-transition:opacity .3s ease;transition:opacity .3s ease;opacity:1}
+.nav-logo-img:hover{opacity:.5;-webkit-transition:opacity .3s ease;transition:opacity .3s ease}
+.nav-logo em{color:var(--g);font-style:normal}
+.nav-links{display:flex;align-items:center;gap:24px}
+.nav-link{font-size:13px;color:var(--muted2);text-decoration:none;transition:color .2s}
+.nav-link:hover{color:var(--text)}
+.nav-btn-buy{background:var(--g);color:#1a0f00;font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;padding:10px 18px;border-radius:8px;text-decoration:none;white-space:nowrap;transition:transform .15s,box-shadow .15s;box-shadow:0 2px 12px rgba(240,180,41,.3);flex-shrink:0}
+.nav-btn-buy:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(240,180,41,.45)}
+
+/* ═══ HERO ═══ */
+.hero{position:relative;height:100svh;min-height:600px;max-height:960px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;padding-bottom:12vh}
+.hero-bg{position:absolute;inset:0;background:#07070d url('https://i.ibb.co/rKrykYFW/gettyimages-2168418878-jpg-2.png') center/cover no-repeat}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(7,7,13,.55) 0%,rgba(7,7,13,.78) 60%,rgba(7,7,13,.95) 100%)}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1100px;padding:0 32px;display:flex;flex-direction:column;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.14);border-radius:50px;padding:6px 16px;font-size:11px;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.8px;margin-bottom:28px;background:rgba(255,255,255,.06);backdrop-filter:blur(8px)}
+.pulse{width:6px;height:6px;border-radius:50%;background:var(--g);animation:pulse 2s ease infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.5)}}
+.hero h1{font-family:'Unbounded',sans-serif;font-size:clamp(32px,6.5vw,96px);font-weight:900;line-height:.95;letter-spacing:-4px;margin-bottom:16px;color:#fff;width:100%;}
+.h1-line{display:block}
+.h1-gold{background:linear-gradient(135deg,#f7c95a 0%,#F0B429 50%,#e09000 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.h1-meta{font-size:12px;color:rgba(255,255,255,.38);letter-spacing:.8px;margin-bottom:18px;text-transform:uppercase}
+.hero-sub{font-size:16px;color:rgba(255,255,255,.5);line-height:1.65;margin-bottom:36px;max-width:480px}
+.hero-stats{display:flex;width:100%;max-width:720px;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden;background:rgba(0,0,0,.3);backdrop-filter:blur(16px);margin-bottom:36px}
+.hs{flex:1;padding:14px 8px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.hs:last-child{border-right:none}
+.hs-val{font-family:'Unbounded',sans-serif;font-size:22px;font-weight:900;color:#fff;letter-spacing:-1px;line-height:1}
+.hs-label{font-size:10px;color:rgba(255,255,255,.4);margin-top:4px}
+.hero-actions{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.btn-buy-hero{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#f7c95a,#F0B429,#d99600);color:#1a0f00;font-family:'Unbounded',sans-serif;font-size:13px;font-weight:700;padding:15px 30px;border-radius:10px;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 24px rgba(240,180,41,.4)}
+.btn-buy-hero svg{width:14px;height:14px;flex-shrink:0}
+.btn-buy-hero:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(240,180,41,.55)}
+.btn-outline-hero{display:inline-flex;align-items:center;gap:6px;color:rgba(255,255,255,.55);font-size:13px;text-decoration:none;padding:15px 22px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);transition:border-color .15s,color .15s}
+.btn-outline-hero:hover{border-color:rgba(255,255,255,.25);color:#fff}
+.hero-price-block{text-align:center}
+.hero-price-main{font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700;color:var(--g)}
+.hero-price-sub{font-size:11px;color:rgba(255,255,255,.35);margin-top:4px}
+.hero-scroll{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:2;opacity:.3;animation:bounce 2s ease infinite;text-decoration:none}
+.hero-noise{display:none}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+.hero-scroll svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* SECTIONS */
+.dark-section{background:var(--bg)}
+.light-section{background:var(--light)}
+.section{padding:96px 48px;max-width:1140px;margin:0 auto}
+.s-tag{font-family:'Unbounded',sans-serif;font-size:9px;font-weight:700;color:var(--g);letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+.s-tag-d{color:#9a7a2a}
+.s-head{font-family:'Unbounded',sans-serif;font-size:clamp(26px,3vw,44px);font-weight:900;letter-spacing:-1.5px;line-height:1.08;margin-bottom:48px;color:var(--text)}
+.s-head-d{color:var(--text-dark)}
+
+/* TOOLS */
+.tools-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:18px;overflow:hidden}
+.tool{background:var(--bg2);padding:30px 26px;transition:background .2s}
+.tool:hover{background:var(--bg3)}
+.tool-num{font-family:'Unbounded',sans-serif;font-size:9px;font-weight:700;color:var(--g);letter-spacing:2px;margin-bottom:18px;opacity:.7}
+.tool-name{font-size:15px;font-weight:600;margin-bottom:6px;color:var(--text)}
+.tool-desc{font-size:13px;color:var(--muted2);line-height:1.55}
+
+/* CURRICULUM */
+.curr{display:flex;flex-direction:column;gap:2px}
+.curr-item{display:flex;align-items:stretch;background:#fff;border:1px solid var(--border-light);border-radius:12px;overflow:hidden;transition:box-shadow .2s,transform .15s}
+.curr-item:hover{box-shadow:0 4px 18px rgba(0,0,0,.07);transform:translateX(3px)}
+.curr-num{width:56px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'Unbounded',sans-serif;font-size:17px;font-weight:900;color:var(--g);background:#faf7f0;border-right:1px solid rgba(240,180,41,.14)}
+.curr-body{padding:18px 22px;flex:1}
+.curr-title{font-size:15px;font-weight:700;margin-bottom:3px;color:var(--text-dark)}
+.curr-desc{font-size:13px;color:#7a7068;line-height:1.55}
+.curr-badge{align-self:center;margin-right:18px;background:rgba(240,180,41,.1);border:1px solid rgba(240,180,41,.25);color:#9a7a2a;font-size:9px;font-weight:700;letter-spacing:1px;padding:3px 9px;border-radius:50px;text-transform:uppercase;flex-shrink:0;font-family:'Unbounded',sans-serif}
+
+/* CALCULATOR */
+.calc-wrap{background:var(--bg2);border:1px solid var(--border);border-radius:22px;padding:44px;position:relative;overflow:hidden}
+.calc-wrap::after{content:'';position:absolute;top:-80px;right:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(240,180,41,.05) 0%,transparent 70%);pointer-events:none}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.calc-label{font-size:11px;color:var(--muted2);letter-spacing:.5px;margin-bottom:9px;text-transform:uppercase}
+.calc-budget-row{display:flex;gap:7px;margin-bottom:26px;flex-wrap:wrap}
+.calc-btn{background:var(--bg3);border:1px solid var(--border);color:var(--muted2);font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;padding:9px 16px;border-radius:8px;cursor:pointer;transition:all .2s}
+.calc-btn.active{background:var(--glow);border-color:var(--gborder);color:var(--g)}
+.calc-scenarios{display:flex;gap:5px;margin-bottom:22px}
+.calc-sc{flex:1;text-align:center;padding:11px 6px;border-radius:10px;border:1px solid var(--border);cursor:pointer;transition:all .2s}
+.calc-sc:hover{border-color:var(--gborder)}
+.calc-sc.active{border-color:var(--gborder);background:var(--glow)}
+.calc-sc-name{font-size:10px;font-weight:700;letter-spacing:.5px;font-family:'Unbounded',sans-serif;margin-bottom:3px;color:var(--muted2)}
+.calc-sc.active .calc-sc-name{color:var(--g)}
+.calc-sc-roi{font-size:11px;color:var(--muted)}
+.calc-slider{width:100%;height:3px;border-radius:2px;appearance:none;-webkit-appearance:none;background:var(--border);outline:none;cursor:pointer;margin:12px 0 6px}
+.calc-slider::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:var(--g);cursor:pointer;border:2px solid var(--bg)}
+.calc-slider::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:var(--g);cursor:pointer;border:2px solid var(--bg)}
+.calc-slider-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.calc-formula{font-size:11px;color:var(--muted2);line-height:1.7;margin-top:12px;padding:11px 13px;border:1px solid var(--border);border-radius:9px;font-family:monospace;background:var(--bg3)}
+.calc-disclaimer{font-size:11px;color:var(--muted);margin-top:10px;opacity:.6;line-height:1.6}
+.calc-right{text-align:center;padding-top:8px}
+.calc-result-label{font-size:11px;color:var(--muted2);margin-bottom:10px;text-transform:uppercase;letter-spacing:1px}
+.calc-result-num{font-family:'Unbounded',sans-serif;font-size:68px;font-weight:900;letter-spacing:-4px;line-height:1;transition:all .3s}
+.calc-result-num.cons{color:var(--muted2)}
+.calc-result-num.real{color:var(--g)}
+.calc-result-num.opti{color:#6ee7a0}
+.calc-result-sub{font-size:12px;color:var(--muted2);margin-top:10px}
+.calc-legal{font-size:10px;color:var(--muted);margin-top:14px;max-width:280px;line-height:1.55;opacity:.75}
+
+/* REVIEWS */
+.reviews-carousel-wrap{position:relative}
+.reviews-track{display:flex;gap:14px;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+@media(max-width:768px){
+  .reviews-carousel-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .reviews-carousel-wrap::-webkit-scrollbar{display:none}
+  .reviews-track{transition:none;transform:none !important}
+  .rc{flex:0 0 88vw;scroll-snap-align:start}
+}
+.rc{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius);padding:26px;flex:0 0 calc(33.333% - 10px);min-width:0}
+.rc-stars{font-size:13px;letter-spacing:1px;margin-bottom:12px;color:#f0a500}
+.rc-text{font-size:14px;line-height:1.7;color:#3a3530;margin-bottom:16px;font-style:italic}
+.rc-result{background:#faf7f0;border:1px solid rgba(240,180,41,.2);border-radius:10px;padding:10px 13px;margin-bottom:16px}
+.rc-result-tag{font-family:'Unbounded',sans-serif;font-size:9px;font-weight:700;color:#9a7a2a;letter-spacing:1.5px;margin-bottom:3px}
+.rc-result-text{font-size:12px;color:#6a6058;line-height:1.4}
+.rc-author{display:flex;align-items:center;gap:9px}
+.rc-avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#F0B429,#f7c95a);display:flex;align-items:center;justify-content:center;font-family:'Unbounded',sans-serif;font-size:11px;font-weight:900;color:#1a0f00;flex-shrink:0}
+.rc-name{font-size:13px;font-weight:600;color:var(--text-dark)}
+.rc-city{font-size:11px;color:#9a9088}
+.reviews-nav{display:flex;align-items:center;gap:12px;margin-top:24px}
+@media(max-width:768px){.reviews-nav{display:none !important}}
+.rv-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--border-light);background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color .2s,background .2s}
+.rv-btn:hover{border-color:rgba(240,180,41,.4);background:#faf7f0}
+.rv-btn svg{width:14px;height:14px;stroke:#7a7068;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.rv-dots{display:flex;gap:5px}
+.rv-dot{width:6px;height:6px;border-radius:50%;background:rgba(0,0,0,.15);transition:all .3s;cursor:pointer}
+.rv-dot.active{background:#9a7a2a;width:18px;border-radius:3px}
+
+/* COMPARE */
+.compare-wrap{overflow-x:auto}
+.compare-table{width:100%;border-collapse:collapse;min-width:540px}
+.compare-table th{padding:13px 18px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#9a9088;text-align:center;border-bottom:1px solid var(--border-light)}
+.compare-table th:first-child{text-align:left}
+.compare-table th.hl{color:#9a7a2a;background:rgba(240,180,41,.07);text-align:center}
+.compare-table td{padding:12px 18px;font-size:13px;border-bottom:1px solid var(--border-light);color:#7a7068}
+.compare-table td:first-child{color:var(--text-dark);font-weight:500}
+.compare-table td.hl{background:rgba(240,180,41,.05);text-align:center;color:#9a7a2a;font-weight:700}
+.compare-table td.no{color:#cc5555;text-align:center}
+.compare-table td.yes{color:#6a9a6a;text-align:center}
+.compare-table tr:last-child td{border-bottom:none}
+
+/* INCLUDES */
+.inc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:18px;overflow:hidden}
+.inc{background:var(--bg2);padding:32px 28px;transition:background .2s}
+.inc:hover{background:var(--bg3)}
+.inc-val{font-family:'Unbounded',sans-serif;font-size:38px;font-weight:900;letter-spacing:-2px;color:var(--g);line-height:1;margin-bottom:10px}
+.inc-title{font-size:14px;font-weight:600;margin-bottom:5px;color:var(--text)}
+.inc-desc{font-size:13px;color:var(--muted2);line-height:1.55}
+
+/* AUTHOR */
+.author-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.author-left{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:32px}
+.author-avatar{width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,#1a1500,#2a2000);border:1px solid var(--gborder);display:flex;align-items:center;justify-content:center;font-family:'Unbounded',sans-serif;font-size:24px;font-weight:900;color:var(--g);margin-bottom:18px}
+.author-name{font-family:'Unbounded',sans-serif;font-size:19px;font-weight:900;letter-spacing:-1px;margin-bottom:3px}
+.author-since{font-size:11px;color:var(--muted2);margin-bottom:14px;letter-spacing:.5px;text-transform:uppercase}
+.author-bio{font-size:14px;color:var(--muted2);line-height:1.75}
+.author-right{display:flex;flex-direction:column;gap:7px}
+.fail-label{font-family:'Unbounded',sans-serif;font-size:9px;font-weight:700;color:var(--muted2);letter-spacing:2px;text-transform:uppercase;margin-bottom:3px}
+.fail{border:1px solid var(--border);border-left:2px solid #cc5555;border-radius:0 12px 12px 0;padding:18px;background:var(--bg2)}
+.fail-head{font-size:13px;font-weight:700;color:#e07070;margin-bottom:5px}
+.fail-text{font-size:13px;color:var(--muted2);line-height:1.5}
+
+/* WHO */
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.who{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius);padding:28px;transition:box-shadow .2s,transform .2s}
+.who:hover{box-shadow:0 8px 28px rgba(0,0,0,.08);transform:translateY(-2px)}
+.who-num{font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;color:rgba(240,180,41,.45);letter-spacing:2px;margin-bottom:14px}
+.who-title{font-size:15px;font-weight:700;margin-bottom:7px;color:var(--text-dark)}
+.who-desc{font-size:13px;color:#7a7068;line-height:1.6}
+
+/* PRICING */
+.pricing-outer{max-width:460px;margin:0 auto;background:var(--bg2);border:1px solid var(--gborder);border-radius:22px;padding:44px 38px;text-align:center;position:relative;overflow:hidden}
+.pricing-outer::before{content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(240,180,41,.07) 0%,transparent 70%);pointer-events:none;z-index:0}
+.pricing-outer>*{position:relative;z-index:1}
+.pricing-tag{display:inline-block;background:var(--glow);border:1px solid var(--gborder);color:var(--g);font-size:10px;font-weight:700;letter-spacing:2px;padding:5px 14px;border-radius:50px;text-transform:uppercase;margin-bottom:18px;font-family:'Unbounded',sans-serif}
+.pricing-price{font-family:'Unbounded',sans-serif;font-size:60px;font-weight:900;color:var(--g);letter-spacing:-3px;line-height:1;margin-bottom:5px}
+.pricing-note{font-size:13px;color:var(--muted2);margin-bottom:28px}
+.feat-list{list-style:none;text-align:left;margin-bottom:22px;display:flex;flex-direction:column;gap:8px}
+.feat-list li{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--muted2)}
+.chk{width:17px;height:17px;border-radius:50%;background:var(--glow);border:1px solid var(--gborder);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.chk svg{width:9px;height:9px;stroke:var(--g);stroke-width:2.5;fill:none}
+.instant-box{border:1px solid var(--gborder);border-radius:11px;padding:14px 16px;margin-bottom:22px;background:var(--glow);text-align:left;display:flex;gap:11px;align-items:flex-start}
+.instant-icon{font-size:18px;flex-shrink:0;line-height:1;margin-top:1px}
+.instant-title{font-size:13px;font-weight:700;color:var(--g);margin-bottom:2px}
+.instant-text{font-size:12px;color:var(--muted2);line-height:1.5}
+/* BTN BUY (pricing block) — з glow від Cursor */
+.btn-buy{display:block;width:100%;background:linear-gradient(135deg,#e6a800 0%,#F0B429 40%,#f7c95a 60%,#e6a800 100%);color:#1a0f00;font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700;padding:18px;border-radius:12px;letter-spacing:-.3px;text-decoration:none;border:none;cursor:pointer;position:relative;overflow:hidden;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s;box-shadow:0 4px 20px rgba(240,180,41,.35)}
+.btn-buy::before{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);transition:transform .45s ease}
+.btn-buy::after{content:'';position:absolute;inset:-2px;border-radius:14px;background:linear-gradient(135deg,#F0B429,#f7c95a,#F0B429);z-index:-1;opacity:0;transition:opacity .2s;filter:blur(10px)}
+.btn-buy:hover{transform:translateY(-3px) scale(1.015);box-shadow:0 8px 32px rgba(240,180,41,.55),0 0 0 3px rgba(240,180,41,.15)}
+.btn-buy:hover::before{transform:translateX(100%)}
+.btn-buy:hover::after{opacity:1}
+.btn-buy:active{transform:translateY(0) scale(.99)}
+.btn-buy:focus,.btn-buy:focus-visible{outline:none}
+.btn-buy-inner{position:relative;z-index:1}
+.btn-sub{font-size:12px;color:var(--muted);margin-top:11px}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:2px}
+.faq-item{background:#fff;border:1px solid var(--border-light);border-radius:12px;overflow:hidden;transition:box-shadow .2s}
+.faq-item:hover{box-shadow:0 3px 14px rgba(0,0,0,.06)}
+.faq-item.open{border-color:rgba(240,180,41,.2)}
+.faq-trigger{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;cursor:pointer;gap:14px;user-select:none}
+.faq-q{font-size:14px;font-weight:600;color:var(--text-dark)}
+.faq-icon{width:20px;height:20px;border-radius:50%;border:1px solid var(--border-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s;color:#9a9088}
+.faq-icon svg{width:10px;height:10px;transition:transform .3s;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.faq-item.open .faq-icon{border-color:rgba(240,180,41,.3);background:rgba(240,180,41,.08);color:#9a7a2a}
+.faq-item.open .faq-icon svg{transform:rotate(45deg)}
+.faq-body{max-height:0;overflow:hidden;transition:max-height .35s cubic-bezier(.22,1,.36,1)}
+.faq-item.open .faq-body{max-height:none}
+.faq-a{font-size:13px;color:#7a7068;line-height:1.65;padding:0 24px 20px}
+
+/* STICKY */
+.sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:200;background:rgba(13,13,18,.96);backdrop-filter:blur(20px);border-top:1px solid var(--border);padding:13px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;transform:translateY(100%);transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-left .sticky-title{font-family:'Unbounded',sans-serif;font-size:13px;font-weight:700}
+.sticky-left .sticky-sub{font-size:12px;color:var(--muted2);margin-top:2px}
+.sticky-btn{background:var(--g);color:#1a0f00;font-family:'Unbounded',sans-serif;font-size:12px;font-weight:700;padding:11px 22px;border-radius:8px;text-decoration:none;white-space:nowrap;transition:opacity .15s;flex-shrink:0}
+.sticky-btn:hover{opacity:.88}
+
+#confetti-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9998}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);z-index:9000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .25s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{background:var(--light);border-radius:18px;max-width:600px;width:100%;max-height:80vh;overflow:hidden;display:flex;flex-direction:column;transform:translateY(20px);transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.modal-overlay.open .modal{transform:translateY(0)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:22px 28px;border-bottom:1px solid var(--border-light);flex-shrink:0}
+.modal-title{font-family:'Unbounded',sans-serif;font-size:14px;font-weight:700;color:var(--text-dark)}
+.modal-close{width:30px;height:30px;border-radius:50%;border:1px solid var(--border-light);background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#9a9088;font-size:16px;transition:background .2s}
+.modal-close:hover{background:rgba(0,0,0,.06)}
+.modal-body{padding:24px 28px;overflow-y:auto;font-size:13px;color:#5a5550;line-height:1.8}
+footer{background:var(--bg2);border-top:1px solid var(--border);padding:32px 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-logo{font-family:'Unbounded',sans-serif;font-size:12px;font-weight:700;color:var(--muted2)}
+.footer-logo em{color:var(--g);font-style:normal}
+.footer-links{display:flex;gap:16px;flex-wrap:wrap}
+.footer-link{font-size:11px;color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.1);transition:color .2s}
+.footer-link:hover{color:var(--muted2)}
+
+@media(max-width:900px){
+  nav{padding:12px 16px}
+  .nav-link{display:none}
+  .hero h1{white-space:normal;font-size:clamp(28px,8vw,72px);letter-spacing:-2px}
+  .hero{max-height:none}
+  .hero h1{font-size:34px;letter-spacing:-1.5px}
+  .hero-sub{font-size:14px}
+  .hero-stats{max-width:100%}
+  .hero-actions{flex-direction:column;width:100%;max-width:100%}
+  .btn-buy-hero,.btn-outline-hero{width:100%;justify-content:center}
+  .section{padding:56px 16px}
+  .s-head{font-size:26px;margin-bottom:32px}
+  .rc{flex:0 0 calc(80vw)}
+  .who-grid{grid-template-columns:1fr}
+  .tools-grid{grid-template-columns:1fr 1fr}
+  .inc-grid{grid-template-columns:1fr 1fr}
+  .calc-grid{grid-template-columns:1fr;gap:28px}
+  .calc-right{border-top:1px solid var(--border);padding-top:28px}
+  .calc-result-num{font-size:52px}
+  .author-wrap{grid-template-columns:1fr}
+  .pricing-outer{padding:28px 18px}
+  .pricing-price{font-size:48px}
+  .faq-trigger{padding:16px 18px}
+  .faq-a{padding:0 18px 16px}
+  footer{padding:22px 16px;flex-direction:column;text-align:center}
+  .sticky-cta{padding:10px 16px}
+  .sticky-left .sticky-sub{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-scroll,.pulse{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+@media(max-width:480px){
+  .tools-grid,.inc-grid{grid-template-columns:1fr}
+  .hero h1{font-size:28px}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .nav-btn-buy{font-size:10px;padding:8px 12px}
+  .hero-proof{flex-direction:column;align-items:center;text-align:center;gap:6px}
+}
+
+#curriculum, #pricing, #faq-section, #author, #reviews {
+  scroll-margin-top: 24px;
+}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="pb"></div>
+<canvas id="confetti-canvas"></canvas>
+
+<!-- TICKER seamless -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="ticker-track">
+    <span class="ticker-unit">Amazon FBA 2026<span class="ticker-sep">·</span>167 сторінок<span class="ticker-sep">·</span>Helium 10 · Keepa · Jungle Scout<span class="ticker-sep">·</span>AI воркфлоу<span class="ticker-sep">·</span>Тільки для українців<span class="ticker-sep">·</span>Без підписки<span class="ticker-sep">·</span>Amazon FBA 2026<span class="ticker-sep">·</span>167 сторінок<span class="ticker-sep">·</span>Helium 10 · Keepa · Jungle Scout<span class="ticker-sep">·</span>AI воркфлоу<span class="ticker-sep">·</span>Тільки для українців<span class="ticker-sep">·</span>Без підписки<span class="ticker-sep">·</span></span>
+    <span class="ticker-unit" aria-hidden="true">Amazon FBA 2026<span class="ticker-sep">·</span>167 сторінок<span class="ticker-sep">·</span>Helium 10 · Keepa · Jungle Scout<span class="ticker-sep">·</span>AI воркфлоу<span class="ticker-sep">·</span>Тільки для українців<span class="ticker-sep">·</span>Без підписки<span class="ticker-sep">·</span>Amazon FBA 2026<span class="ticker-sep">·</span>167 сторінок<span class="ticker-sep">·</span>Helium 10 · Keepa · Jungle Scout<span class="ticker-sep">·</span>AI воркфлоу<span class="ticker-sep">·</span>Тільки для українців<span class="ticker-sep">·</span>Без підписки<span class="ticker-sep">·</span></span>
+  </div>
+</div>
+
+<!-- NAV — з кнопкою купити (наша версія) -->
+<nav>
+  <a href="#" class="nav-logo-img" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"  ><img src="data:image/png;base64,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SR2y6eVr7GTt5PfeSm8Yyez708u7bnvKXH7zbL/aorpaKyKrpJRu2Rh6j2gjrBHaDzCgWtlwHNr9hV09uWep2jeR5emk5xTAdjh39xHMLK7b3at5ut6x7NflPpPz8etoNl7crxdLd3jR5x+Pkm8tPzjTXEsvD5LlbWw1jhyrKbaOXfvJ6nflAr1aZ6k2DOKQNpZBSXNrd5qGVw4x3lp+G3xHrAW6r53MZWz7+nGiuO7/ACPJso/QzLWvCqmUW810Fya08dRYZo73Sjc8DR5Odo/BJ2d6jue5cmraSqoap9LW001NURnZ8UrCx7T4g8wp+rEZNjGP5LTe175aaWuaBs10jPPZ+C8ec31ELUYG+N63pTlU8qOuOE+k+SDl7tWq+Nirkz1Txj1+qCaKRWYdHikl46jFbu6nf1imrfOZ6A8DcD0g+lccyzAMuxgvdd7JUxwN/wB4jHlIdu/jbuB69itjhbaws3harjXqnhP57mbytl5WL79HDrjjH+drWERFVTxERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEXuo6WprKllNR081RO87MjiYXucfADmV0zEdDczvXBNcY4bJTO58VUd5SPCMc9/BxauXKzsfEp5V6uKe3055dFjFvZE6WqZly1fZTWq6VVM6qprbWTQN91LHA5zB6SBspWYbophdg4JqumdeatvPylZsYwfCMebt6eL0rpMUccMTYomNjjYNmtaNgB3ALKZe+dmirTHtzV854ev2aDH3ZuVRrer0+UcVfyLsfSpsVrteW2+4W+KOCa4QPfUxxjYFzXAB+3ed+ffw79e644tTgZlObj0X6Y0ipAy8acW9VaqnXR0vozse7Vugc3fZkE5d6PJkfpIUuFGnoj2x02V3e7Fu7KWjEIPc6R4P6Iz8qksvnO91yK9ozEfxiI+/3bXd2iacPWemZn7fZ4c4NaXOIDQNyT2KCGV3E3jJ7pdd9/blZLOPQ55I+YqYWsl7bYNNb1Wh/DK+nNPDsefHJ5gI9HFv6lCpWdysaYou356dIju4z9YTN6L2tVu1HRrPp9xERbllBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERB7aOpqKOqjqqSeSCeJwdHJG4tcwjqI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" style="height:22px;width:auto" alt="Amazon"></a>
+  <div class="nav-links">
+    <a href="#curriculum" class="nav-link">Програма</a>
+    <a href="#faq-section" class="nav-link">FAQ</a>
+    <a href="#pricing" target="_blank" class="nav-btn-buy">Почати →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" role="presentation"></div>
+  <div class="hero-inner">
+    <div class="eyebrow reveal"><div class="pulse"></div>Amazon FBA · Практичний посібник</div>
+    <h1 class="reveal d1">
+      <span class="h1-gold">Від ідеї до першого продажу.</span>
+    </h1>
+    <p class="h1-meta reveal d1">на Amazon.com · актуально 2026</p>
+    <p class="hero-sub reveal d2">Від реєстрації до складу Amazon — крок за кроком.<br>Читаєш сьогодні — запускаєшся завтра.</p>
+    <div class="hero-stats reveal d3">
+      <div class="hs"><div class="hs-val">167</div><div class="hs-label">Сторінок</div></div>
+      <div class="hs"><div class="hs-val">47</div><div class="hs-label">Шаблонів</div></div>
+      <div class="hs"><div class="hs-val">🇺🇦</div><div class="hs-label">Для українців</div></div>
+    </div>
+    <div class="hero-actions reveal d4">
+      <a href="https://secure.wayforpay.com/payment/startamazonpayment" target="_blank" class="btn-buy-hero" id="btn-buy">
+        <span>Хочу на Amazon</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#curriculum" class="btn-outline-hero">Програма →</a>
+    </div>
+    <div class="hero-price-block reveal d5">
+      <div class="hero-price-main">1 299 ₴ · одноразово</div>
+      <div class="hero-price-sub">PDF + DOCX · миттєвий доступ · без підписки</div>
+    </div>
+  </div>
+  <a href="#curriculum" class="hero-scroll" aria-label="Далі"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></a>
+</section>
+
+<!-- TOOLS -->
+<div class="dark-section">
+  <div class="section">
+    <div class="s-tag reveal">Інструменти</div>
+    <div class="s-head reveal d1">Реальні інструменти —<br>не скріншоти з YouTube</div>
+    <div class="tools-grid reveal d2">
+      <div class="tool"><div class="tool-num">01 ·· HELIUM 10</div><div class="tool-name">Аналіз ніші</div><div class="tool-desc">Ключові слова, конкуренти, оптимізація лістингу — повний цикл прямо в курсі.</div></div>
+      <div class="tool"><div class="tool-num">02 ·· JUNGLE SCOUT</div><div class="tool-name">Пошук товару</div><div class="tool-desc">Знаходимо прибуткові ніші з реальним попитом і низькою конкуренцією.</div></div>
+      <div class="tool"><div class="tool-num">03 ·· KEEPA</div><div class="tool-name">Історія цін</div><div class="tool-desc">Обов'язковий перед кожним замовленням. Дивимось тренд, а не момент.</div></div>
+      <div class="tool"><div class="tool-num">04 ·· AI WORKFLOW</div><div class="tool-name">ChatGPT + Claude</div><div class="tool-desc">Готові промпти. Лістинги, відповіді, переклади. Мінус 5–10 годин на тиждень.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CURRICULUM -->
+<div class="light-section" id="curriculum">
+  <div class="section">
+    <div class="s-tag s-tag-d reveal">Програма</div>
+    <div class="s-head s-head-d reveal d1">10 ключових розділів.<br>Від нуля до продажів.</div>
+    <div class="curr">
+      <div class="curr-item reveal"><div class="curr-num">01</div><div class="curr-body"><div class="curr-title">Реєстрація аккаунта</div><div class="curr-desc">Документи, верифікація, перші 48 годин в Seller Central — крок за кроком.</div></div></div>
+      <div class="curr-item reveal d1"><div class="curr-num">02</div><div class="curr-body"><div class="curr-title">Вибір прибуткового товару</div><div class="curr-desc">Критерії відбору, Helium 10 і Jungle Scout на практиці. Уникаємо мертвих ніш.</div></div></div>
+      <div class="curr-item reveal d2"><div class="curr-num">03</div><div class="curr-body"><div class="curr-title">Постачальники на Alibaba</div><div class="curr-desc">Пошук, переговори, контроль якості. Шаблони листів і захист від браку.</div></div></div>
+      <div class="curr-item reveal d3"><div class="curr-num">04</div><div class="curr-body"><div class="curr-title">Лістинг, який продає</div><div class="curr-desc">Title, булети, A+ контент, ключові слова — кожен елемент впливає на позицію.</div></div></div>
+      <div class="curr-item reveal d4"><div class="curr-num">05</div><div class="curr-body"><div class="curr-title">Юніт-економіка та фінанси</div><div class="curr-desc">FBA комісії, break-even, реальний прибуток — рахуємо до старту, не після.</div></div></div>
+      <div class="curr-item reveal d5"><div class="curr-num">06</div><div class="curr-body"><div class="curr-title">Реклама PPC з нуля</div><div class="curr-desc">Автоматичні й ручні кампанії, ACoS, Search Term Report. Без зливу бюджету.</div></div></div>
+      <div class="curr-item reveal"><div class="curr-num">07</div><div class="curr-body"><div class="curr-title">Відгуки та репутація</div><div class="curr-desc">Легальні методи збору. Що робити з негативом і фейковими атаками конкурентів.</div></div></div>
+      <div class="curr-item reveal d1"><div class="curr-num">08</div><div class="curr-body"><div class="curr-title">Ризики та помилки</div><div class="curr-desc">Цінові війни, блокування, повернення. Як написати апеляцію яка спрацює.</div></div></div>
+      <div class="curr-item reveal d2"><div class="curr-num">09</div><div class="curr-body"><div class="curr-title">Специфіка для українців 🇺🇦</div><div class="curr-desc">Payoneer, відеоверифікація, LLC в США, заморожені виплати. Лише тут.</div></div><div class="curr-badge">Тільки тут</div></div>
+      <div class="curr-item reveal d3"><div class="curr-num">10</div><div class="curr-body"><div class="curr-title">Масштабування та бренд</div><div class="curr-desc">Другий товар, торгова марка, Amazon.de. Від одного SKU до повноцінного бізнесу.</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CALCULATOR -->
+<div class="dark-section">
+  <div class="section">
+    <div class="s-tag reveal">Калькулятор</div>
+    <div class="s-head reveal d1">Скільки можна заробити<br>на Amazon?</div>
+    <div class="calc-wrap reveal d2" id="calc-wrap-el">
+      <div class="calc-grid">
+        <div>
+          <div class="calc-label">Стартовий бюджет</div>
+          <div class="calc-budget-row">
+            <button class="calc-btn" onclick="setBudget(1500,this)">$1,500</button>
+            <button class="calc-btn active" onclick="setBudget(3000,this)">$3,000</button>
+            <button class="calc-btn" onclick="setBudget(5000,this)">$5,000</button>
+          </div>
+          <div class="calc-label" style="margin-bottom:9px">Сценарій</div>
+          <div class="calc-scenarios">
+            <div class="calc-sc" onclick="setScenario('cons',this)"><div class="calc-sc-name">Обережний</div><div class="calc-sc-roi">ROI ~30%</div></div>
+            <div class="calc-sc active" onclick="setScenario('real',this)"><div class="calc-sc-name">Реалістичний</div><div class="calc-sc-roi">ROI ~55%</div></div>
+            <div class="calc-sc" onclick="setScenario('opti',this)"><div class="calc-sc-name">Оптимістичний</div><div class="calc-sc-roi">ROI ~80%</div></div>
+          </div>
+          <div class="calc-label">Місяців: <span id="mv" style="color:var(--text);font-weight:700">6</span></div>
+          <input class="calc-slider" type="range" min="3" max="18" value="6" step="1" id="ms" oninput="updateCalc()" aria-label="Кількість місяців">
+          <div class="calc-slider-labels"><span>3 міс</span><span>18 міс</span></div>
+          <div class="calc-formula" id="cf"></div>
+          <div class="calc-disclaimer">* Обережний — новачок, мінімальна реклама. Реалістичний — правильна ніша. Оптимістичний — активна реклама, вдалий товар.</div>
+        </div>
+        <div class="calc-right" style="text-align:center;display:flex;flex-direction:column;align-items:center">
+          <div class="calc-result-label">Прогнозований прибуток</div>
+          <div class="calc-result-num real" id="cr">$3,200</div>
+          <div class="calc-result-sub">за <span id="cmt">6 місяців</span></div>
+          <p class="calc-legal">* Прогноз — орієнтир, не гарантія доходу. Результат залежить від ніші, реклами та ваших дій.</p>
+          <div style="margin-top:32px">
+            <a href="#pricing" class="btn-buy-hero" style="font-size:13px;padding:13px 22px;display:inline-flex">
+              <span>Почати</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;position:relative;z-index:1"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- COMPARE -->
+<div class="light-section">
+  <div class="section">
+    <div class="s-tag s-tag-d reveal">Порівняння</div>
+    <div class="s-head s-head-d reveal d1">Чому саме цей курс?</div>
+    <div class="compare-wrap reveal d2">
+      <table class="compare-table">
+        <thead><tr><th>Що важливо</th><th class="hl">⚡ Цей курс</th><th>🇺🇸 Американські</th><th>▶ YouTube</th></tr></thead>
+        <tbody>
+          <tr><td>Специфіка для українців</td><td class="hl">✓ Є</td><td class="no">✗ Немає</td><td class="no">✗ Немає</td></tr>
+          <tr><td>Payoneer + верифікація</td><td class="hl">✓ Повний розділ</td><td class="no">✗ Ні</td><td class="no">✗ Уривками</td></tr>
+          <tr><td>LLC в США для українців</td><td class="hl">✓ Покроково</td><td class="no">✗ Ні</td><td class="no">✗ Немає</td></tr>
+          <tr><td>AI воркфлоу</td><td class="hl">✓ Готові промпти</td><td class="yes">~ Частково</td><td class="no">✗ Рідко</td></tr>
+          <tr><td>Ціна</td><td class="hl">1 299 ₴</td><td class="no">$500–2,000+</td><td class="yes">Безкоштовно</td></tr>
+          <tr><td>Структурованість</td><td class="hl">✓ 167 стор. системно</td><td class="yes">~ Є</td><td class="no">✗ Розкидано</td></tr>
+          <tr><td>Актуальність 2026</td><td class="hl">✓ Оновлено</td><td class="yes">~ Різне</td><td class="no">✗ Часто застаріле</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- INCLUDES -->
+<div class="dark-section">
+  <div class="section">
+    <div class="s-tag reveal">Що входить</div>
+    <div class="s-head reveal d1">Все й одразу.</div>
+    <div class="inc-grid reveal d2">
+      <div class="inc"><div class="inc-val">167</div><div class="inc-title">Сторінок практики</div><div class="inc-desc">Від реєстрації до масштабування. Тільки те що працює в 2026.</div></div>
+      <div class="inc"><div class="inc-val">34</div><div class="inc-title">Розділів + Додатків</div><div class="inc-desc">Кожен додаток — окремий інструмент: шаблони, чек-листи, кейси.</div></div>
+      <div class="inc"><div class="inc-val">AI</div><div class="inc-title">Воркфлоу з AI</div><div class="inc-desc">Готові промпти для ChatGPT і Claude. Економія 5–10 год/тиждень.</div></div>
+      <div class="inc"><div class="inc-val">Q4</div><div class="inc-title">Сезонний календар</div><div class="inc-desc">12 місяців: коли замовляти, коли піднімати рекламу.</div></div>
+      <div class="inc"><div class="inc-val">47</div><div class="inc-title">Шаблонів і промптів</div><div class="inc-desc">Листи постачальникам, апеляції, AI-промпти — копіюй і використовуй.</div></div>
+      <div class="inc"><div class="inc-val">🇺🇦</div><div class="inc-title">Тільки для українців</div><div class="inc-desc">LLC, Payoneer, верифікація — те чого немає в жодному американському курсі.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- AUTHOR -->
+<div class="dark-section" id="author">
+  <div class="section" style="padding-top:0">
+    <div class="s-tag reveal">Автор</div>
+    <div class="s-head reveal d1">Написав курс,<br>який хотів мати на старті.</div>
+    <div class="author-wrap reveal d2">
+      <div class="author-left">
+        <div class="author-avatar">Д</div>
+        <div class="author-name">Дмитро</div>
+        <div class="author-since">Amazon FBA · з 2019 року</div>
+        <div class="author-bio">У 2019 звільнився з офісу де пропрацював менеджером із закупівель майже 6 років. Стартував з $3,200 — продав ноутбук і позичив у брата. Перші два місяці — в мінусі. Третій — перший прибуток $340.</div>
+      </div>
+      <div class="author-right">
+        <div class="fail-label">Реальні провали</div>
+        <div class="fail"><div class="fail-head">💸 Мінус $1,800 — бамбукові дошки</div><div class="fail-text">Не перевірив тренд на Keepa. Ніша падала 8 місяців. Продавав за собівартістю 4 місяці.</div></div>
+        <div class="fail"><div class="fail-head">😬 Блокування на 11 днів</div><div class="fail-text">Завантажив фото з чужим водяним знаком. Три відмови. Четвертий лист — розблокували за 18 годин.</div></div>
+        <div class="fail"><div class="fail-head">📦 Товар на складі 9 місяців</div><div class="fail-text">Не перевірив вимоги до упаковки. $600 заморожені + LTSF комісії щомісяця.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEWS -->
+<div class="light-section" id="reviews">
+  <div class="section">
+    <div class="s-tag s-tag-d reveal">Відгуки</div>
+    <div class="s-head s-head-d reveal d1">Реальні люди.<br>Реальні результати.</div>
+    <div class="reviews-carousel-wrap reveal d2">
+      <div class="reviews-track" id="rv-track">
+        <div class="rc"><div class="rc-stars">★★★★★</div><div class="rc-text">"Нарешті курс де все пояснено по-людськи. Розділ про Payoneer і верифікацію — 10 хвилин замість тижня гуглення."</div><div class="rc-result"><div class="rc-result-tag">РЕЗУЛЬТАТ</div><div class="rc-result-text">Перший продаж через 9 тижнів. Вийшов в плюс на третьому місяці.</div></div><div class="rc-author"><div class="rc-avatar">ОМ</div><div><div class="rc-name">Олег М.</div><div class="rc-city">Львів · Amazon з листопада 2025</div></div></div></div>
+        <div class="rc"><div class="rc-stars">★★★★★</div><div class="rc-text">"Намагалась запуститись по американських курсах — не вийшло. Тут все адаптовано під нашу реальність."</div><div class="rc-result"><div class="rc-result-tag">РЕЗУЛЬТАТ</div><div class="rc-result-text">Стабільний прибуток за шість місяців. Зараз розширює асортимент.</div></div><div class="rc-author"><div class="rc-avatar">АК</div><div><div class="rc-name">Аліна К.</div><div class="rc-city">Київ · Amazon з вересня 2025</div></div></div></div>
+        <div class="rc"><div class="rc-stars">★★★★★</div><div class="rc-text">"Калькулятор юніт-економіки врятував від збиткового товару. Порахував все заздалегідь і поміняв нішу."</div><div class="rc-result"><div class="rc-result-tag">РЕЗУЛЬТАТ</div><div class="rc-result-text">Уникнув збиткової ніші. Перший місяць одразу у плюсі.</div></div><div class="rc-author"><div class="rc-avatar">ВС</div><div><div class="rc-name">Василь С.</div><div class="rc-city">Дніпро · Amazon з грудня 2025</div></div></div></div>
+        <div class="rc"><div class="rc-stars">★★★★★</div><div class="rc-text">"Розділ про PPC — найкраще що я читав по рекламі на Amazon. Зменшив ACoS з 48% до 22% за три тижні."</div><div class="rc-result"><div class="rc-result-tag">РЕЗУЛЬТАТ</div><div class="rc-result-text">ACoS з 48% → 22%. Рекламний бюджет тепер окупається вдвічі краще.</div></div><div class="rc-author"><div class="rc-avatar">МП</div><div><div class="rc-name">Максим П.</div><div class="rc-city">Харків · Amazon з жовтня 2025</div></div></div></div>
+        <div class="rc"><div class="rc-stars">★★★★★</div><div class="rc-text">"Про LLC навіть не думала що можна оформити дистанційно. Завдяки додатку все зробила за тиждень сама."</div><div class="rc-result"><div class="rc-result-tag">РЕЗУЛЬТАТ</div><div class="rc-result-text">LLC відкрила за тиждень без юриста, самостійно.</div></div><div class="rc-author"><div class="rc-avatar">ІК</div><div><div class="rc-name">Ірина К.</div><div class="rc-city">Одеса · Amazon з серпня 2025</div></div></div></div>
+        <div class="rc"><div class="rc-stars">★★★★★</div><div class="rc-text">"Курс окупився ще до першого продажу — одразу знайшов де я помилявся з постачальником. Заощадив більше ніж коштував курс."</div><div class="rc-result"><div class="rc-result-tag">РЕЗУЛЬТАТ</div><div class="rc-result-text">Уникнув бракованої партії ще до старту. Курс окупився одразу.</div></div><div class="rc-author"><div class="rc-avatar">ДЛ</div><div><div class="rc-name">Денис Л.</div><div class="rc-city">Запоріжжя · Amazon з лютого 2026</div></div></div></div>
+      </div>
+      <div class="reviews-nav">
+        <button class="rv-btn" id="rv-prev"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <button class="rv-btn" id="rv-next"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+        <div class="rv-dots" id="rv-dots"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHO -->
+<div class="light-section">
+  <div class="section" style="padding-top:0">
+    <div class="s-tag s-tag-d reveal">Для кого</div>
+    <div class="s-head s-head-d reveal d1">Не важливо чи є досвід.<br>Важливо — що готові діяти.</div>
+    <div class="who-grid">
+      <div class="who reveal d1"><div class="who-num">01 ——</div><div class="who-title">Починаєте з нуля</div><div class="who-desc">Ніколи не продавали на Amazon. Курс веде від самого початку до першого продажу.</div></div>
+      <div class="who reveal d2"><div class="who-num">02 ——</div><div class="who-title">Є бізнес в Україні</div><div class="who-desc">Вже виробляєте або продаєте товари і хочете вийти на міжнародний ринок.</div></div>
+      <div class="who reveal d3"><div class="who-num">03 ——</div><div class="who-title">Пробували і не вийшло</div><div class="who-desc">Вже запускались але щось пішло не так. Окремий розділ про типові помилки.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PRICING -->
+<div class="dark-section" id="pricing" style="margin-top:-1px">
+  <div class="section">
+    <div class="s-tag reveal" style="text-align:center">Ціна</div>
+    <div class="s-head reveal d1" style="text-align:center">Один раз —<br>і ваш назавжди.</div>
+    <div class="pricing-outer reveal d2">
+      <div class="pricing-tag">Одноразова оплата</div>
+      <div class="pricing-price">1 299₴</div>
+      <div class="pricing-note">PDF + DOCX · Миттєвий доступ після оплати</div>
+      <ul class="feat-list">
+        <li><div class="chk"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>167 сторінок практики</li>
+        <li><div class="chk"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>17 розділів + 17 додатків (A–S)</li>
+        <li><div class="chk"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>47 шаблонів, листів і AI-промптів</li>
+        <li><div class="chk"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>AI воркфлоу з готовими промптами</li>
+        <li><div class="chk"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Сезонний календар на 12 місяців</li>
+        <li><div class="chk"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Розділ специфіки для українців 🇺🇦</li>
+      </ul>
+      <div class="instant-box">
+        <div class="instant-icon">⚡</div>
+        <div>
+          <div class="instant-title">Миттєвий доступ після оплати</div>
+          <div class="instant-text">PDF + DOCX надходять на пошту одразу. Починайте читати вже через хвилину.</div>
+        </div>
+      </div>
+      <a href="https://secure.wayforpay.com/payment/startamazonpayment" target="_blank" class="btn-buy" id="btn-buy"><span class="btn-buy-inner">Хочу на Amazon за 1 299 ₴ →</span></a>
+      <div class="btn-sub">Без підписки · Без прихованих платежів · Доступ назавжди</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="light-section" id="faq-section">
+  <div class="section">
+    <div class="s-tag s-tag-d reveal">FAQ</div>
+    <div class="s-head s-head-d reveal d1">Швидкі відповіді.</div>
+    <div class="faq" id="faq">
+      <div class="faq-item reveal"><div class="faq-trigger"><div class="faq-q">Який стартовий капітал потрібен?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Реально стартувати з $1,500–3,000. В курсі є детальний розрахунок всіх витрат — від товару до реклами.</div></div></div>
+      <div class="faq-item reveal d1"><div class="faq-trigger"><div class="faq-q">В якому форматі курс?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">PDF та DOCX. Читайте на будь-якому пристрої. Доступ назавжди — без підписки.</div></div></div>
+      <div class="faq-item reveal d2"><div class="faq-trigger"><div class="faq-q">Чи потрібна юридична особа?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Ні. В курсі є розділ про LLC і ФОП — що краще саме для вашої ситуації.</div></div></div>
+      <div class="faq-item reveal d3"><div class="faq-trigger"><div class="faq-q">Скільки часу до першого продажу?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Реально 2–4 місяці. Більшість часу займає виробництво і доставка товару.</div></div></div>
+      <div class="faq-item reveal d4"><div class="faq-trigger"><div class="faq-q">Чи є підтримка після покупки?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Так. Додаток з 30 найпоширенішими питаннями — більшість ситуацій вже розібрана. Нестандартний випадок — пишіть у Telegram <strong style="color:#9a7a2a">@startamazon</strong>.</div></div></div>
+      <div class="faq-item reveal d5"><div class="faq-trigger"><div class="faq-q">Чи підходить курс якщо я живу за кордоном?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Так. Курс підходить для українців де б вони не знаходились — в Україні, Польщі, Німеччині чи будь-якій іншій країні. Розділ про документи і платежі охоплює різні ситуації.</div></div></div>
+      <div class="faq-item reveal"><div class="faq-trigger"><div class="faq-q">Чи можна продавати на Amazon.de або Amazon.co.uk?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Так, і в курсі є окремий розділ про вихід на європейські маркетплейси. Amazon.de — особливо цікавий для українців через географічну близькість і менш жорстку конкуренцію ніж на .com.</div></div></div>
+      <div class="faq-item reveal d1"><div class="faq-trigger"><div class="faq-q">Курс оновлюється? Amazon часто змінює правила.</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Поточна версія актуальна на 2026 рік. Принципові зміни в правилах Amazon трапляються рідко — більшість механік стабільна роками. Якщо щось суттєво зміниться, покупці отримають оновлення.</div></div></div>
+      <div class="faq-item reveal d2"><div class="faq-trigger"><div class="faq-q">Що якщо курс мені не підійде?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Курс — цифровий інфопродукт. Після оплати повернення коштів не передбачено. Перед покупкою перегляньте зміст і структуру курсу на цій сторінці — все відкрито.</div></div></div>
+      <div class="faq-item reveal d3"><div class="faq-trigger"><div class="faq-q">Чи потрібно знати англійську?</div><div class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div></div><div class="faq-body"><div class="faq-a">Базовий рівень допоможе, але не є обов'язковим. В курсі є готові шаблони листів постачальникам і покупцям англійською — просто копіюєте і адаптуєте. Для лістингів є AI-промпти які генерують текст за вашим описом.</div></div></div>
+    </div>
+  </div>
+</div>
+
+<footer style="background:var(--bg2);border-top:1px solid var(--border);padding:24px 48px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+  <div style="display:flex;align-items:center;gap:16px">
+    <a href="https://t.me/startamazon" target="_blank" style="display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--muted2);font-size:12px;transition:color .2s" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--muted2)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8l-1.68 7.94c-.12.56-.46.7-.93.43l-2.58-1.9-1.24 1.2c-.14.14-.26.26-.52.26l.18-2.62 4.74-4.28c.2-.18-.05-.28-.32-.1L7.9 14.6l-2.53-.79c-.55-.17-.56-.55.12-.82l9.86-3.8c.46-.17.86.11.29.61z" fill="currentColor"/></svg>
+      @startamazon
+    </a>
+    <a href="https://instagram.com/startamazon.com.ua" target="_blank" style="display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--muted2);font-size:12px;transition:color .2s" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--muted2)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      @startamazon.com.ua
+    </a>
+  </div>
+  <div style="display:flex;gap:16px">
+    <a href="#" class="footer-link" onclick="openModal('offer');return false;">Публічна оферта</a>
+    <a href="#" class="footer-link" onclick="openModal('privacy');return false;">Політика конфіденційності</a>
+  </div>
+  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">
+    <div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+      <div style="font-size:11px;color:var(--muted);white-space:nowrap">© 2026 · Практичний курс для українців</div>
+      <div style="font-size:13px;color:#f0a500;letter-spacing:1px;white-space:nowrap">★★★★★</div>
+    </div>
+  </div>
+</footer>
+
+<!-- MODALS -->
+<div class="modal-overlay" id="modal-overlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-title" id="modal-title"></div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<div class="sticky-cta" id="sticky">
+  <div class="sticky-left">
+    <div class="sticky-title">Старт на Amazon · 2026</div>
+    <div class="sticky-sub">167 сторінок · PDF + DOCX · Миттєвий доступ</div>
+  </div>
+  <a href="#pricing" class="sticky-btn">Придбати за 1 299 ₴ →</a>
+</div>
+
+<script>
+function setScrollPad() {
+  var nav = document.querySelector('nav');
+  var ticker = document.querySelector('.ticker');
+  var tickerH = ticker ? ticker.offsetHeight : 0;
+  var navH = nav ? nav.offsetHeight : 0;
+  // ticker is above nav but nav is sticky; we only need nav height for scroll-margin
+  document.documentElement.style.setProperty('--scroll-pad', (navH + 16) + 'px');
+}
+
+// Smooth scroll with correct nav offset for all anchor links
+function navHeight() {
+  var nav = document.querySelector('nav');
+  return nav ? nav.offsetHeight : 58;
+}
+// native scroll via CSS scroll-margin-top
+setScrollPad();
+window.addEventListener('resize', setScrollPad);
+
+function fixCalcMobile() {
+  if (window.innerWidth <= 768) {
+    var wrap = document.getElementById('calc-wrap-el');
+    if (wrap) {
+      wrap.style.marginLeft = '0';
+      wrap.style.marginRight = '0';
+      wrap.style.width = '100%';
+      wrap.style.boxSizing = 'border-box';
+    }
+  }
+}
+fixCalcMobile();
+window.addEventListener('resize', fixCalcMobile);
+
+// REVEAL
+var obs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(function(el) { obs.observe(el); });
+
+// PROGRESS
+window.addEventListener('scroll', function() {
+  var pct = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight) * 100;
+  document.getElementById('pb').style.width = pct + '%';
+}, { passive: true });
+
+// STICKY
+var heroEl = document.querySelector('.hero');
+var pricingEl = document.getElementById('pricing');
+var stickyEl = document.getElementById('sticky');
+window.addEventListener('scroll', function() {
+  var hb = heroEl.getBoundingClientRect().bottom;
+  var pt = pricingEl.getBoundingClientRect().top;
+  stickyEl.classList.toggle('show', hb < 0 && pt > window.innerHeight);
+}, { passive: true });
+
+// HERO BG fallback
+(function() {
+  var bg = document.querySelector('.hero-bg');
+  if (!bg) return;
+  var fallback = 'https://i.ibb.co/rKrykYFW/gettyimages-2168418878-jpg-2.png';
+  var img = new Image();
+  img.onload = function() { bg.style.backgroundImage = "url('/hero.jpg'), url('" + fallback + "')"; };
+  img.onerror = function() {};
+  img.src = '/hero.jpg';
+})();
+
+// CALCULATOR
+var budget = 3000, scenario = 'real';
+var roi = { cons: 0.30, real: 0.55, opti: 0.80 };
+var growth = { cons: 1.07, real: 1.12, opti: 1.18 };
+function setBudget(v, btn) {
+  budget = v;
+  document.querySelectorAll('.calc-btn').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+  updateCalc();
+}
+function setScenario(sc, el) {
+  scenario = sc;
+  document.querySelectorAll('.calc-sc').forEach(function(b) { b.classList.remove('active'); });
+  el.classList.add('active');
+  updateCalc();
+}
+function updateCalc() {
+  var m = parseInt(document.getElementById('ms').value);
+  document.getElementById('mv').textContent = m;
+  var mt = m === 1 ? '1 місяць' : m < 5 ? m + ' місяці' : m + ' місяців';
+  document.getElementById('cmt').textContent = mt;
+  var base = Math.round(budget * roi[scenario]);
+  var extra = Math.max(0, m - 3);
+  var result = Math.round(base * Math.pow(growth[scenario], extra) / 100) * 100;
+  var el = document.getElementById('cr');
+  el.textContent = '$' + result.toLocaleString();
+  el.className = 'calc-result-num ' + scenario;
+  var gp = Math.round((growth[scenario] - 1) * 100);
+  document.getElementById('cf').innerHTML = extra > 0
+    ? 'Формула: $' + budget.toLocaleString() + ' × ' + Math.round(roi[scenario]*100) + '% ROI = $' + base.toLocaleString() + '<br>+ ' + gp + '% реінвестування × ' + extra + ' міс.'
+    : 'Формула: $' + budget.toLocaleString() + ' × ' + Math.round(roi[scenario]*100) + '% ROI = $' + base.toLocaleString() + ' (перші 3 міс.)';
+}
+updateCalc();
+
+// REVIEWS CAROUSEL
+var track = document.getElementById('rv-track');
+var cards = track.querySelectorAll('.rc');
+var total = cards.length;
+var perPage = window.innerWidth < 600 ? 1 : window.innerWidth < 1000 ? 2 : 3;
+var pages = Math.ceil(total / perPage);
+var current = 0;
+var dotsEl = document.getElementById('rv-dots');
+
+function buildDots() {
+  dotsEl.innerHTML = '';
+  for (var i = 0; i < pages; i++) {
+    var d = document.createElement('div');
+    d.className = 'rv-dot' + (i === current ? ' active' : '');
+    d.setAttribute('data-i', i);
+    d.addEventListener('click', function() { goTo(parseInt(this.getAttribute('data-i'))); });
+    dotsEl.appendChild(d);
+  }
+}
+function goTo(n) {
+  if (window.innerWidth <= 768) return;
+  current = Math.max(0, Math.min(n, pages - 1));
+  var cardW = cards[0].offsetWidth + 14;
+  track.style.transform = 'translateX(-' + (current * perPage * cardW) + 'px)';
+  dotsEl.querySelectorAll('.rv-dot').forEach(function(d, i) {
+    d.classList.toggle('active', i === current);
+  });
+}
+document.getElementById('rv-prev').addEventListener('click', function() { goTo(current - 1); });
+document.getElementById('rv-next').addEventListener('click', function() { goTo(current + 1); });
+buildDots();
+
+window.addEventListener('resize', function() {
+  perPage = window.innerWidth < 600 ? 1 : window.innerWidth < 1000 ? 2 : 3;
+  pages = Math.ceil(total / perPage);
+  current = 0;
+  track.style.transform = 'translateX(0)';
+  buildDots();
+});
+
+// MODALS
+var modalContent = {
+  offer: {
+    title: 'Публічна оферта',
+    body: '<p><strong>Договір публічної оферти</strong></p><p>Цей документ є офіційною пропозицією (офертою) на придбання електронного освітнього матеріалу «Старт на Amazon» (далі — Курс).</p><p><strong>1. Предмет договору</strong><br>Продавець надає Покупцю доступ до електронних файлів Курсу у форматах PDF та DOCX після здійснення оплати.</p><p><strong>2. Порядок оплати</strong><br>Оплата здійснюється через платіжні сервіси, зазначені на сайті. Після підтвердження оплати файли надсилаються на електронну адресу Покупця протягом 24 годин.</p><p><strong>3. Доставка</strong><br>Курс є цифровим продуктом. Доставка здійснюється виключно в електронному вигляді на e-mail, вказаний при оплаті.</p><p><strong>4. Повернення коштів</strong><br>Зважаючи на цифровий характер продукту, повернення коштів після надання доступу до матеріалів не передбачено.</p><p><strong>5. Авторські права</strong><br>Всі матеріали Курсу є інтелектуальною власністю автора. Передача, копіювання або перепродаж матеріалів третім особам заборонена.</p><p><strong>6. Прийняття оферти</strong><br>Здійснення оплати є беззастережним прийняттям умов цього договору.</p>'
+  },
+  privacy: {
+    title: 'Політика конфіденційності',
+    body: '<p><strong>Політика конфіденційності</strong></p><p>Ця сторінка пояснює які дані ми збираємо і як їх використовуємо.</p><p><strong>1. Які дані збираємо</strong><br>При оплаті ми отримуємо ім&#39;я та електронну адресу Покупця виключно для надсилання придбаних матеріалів.</p><p><strong>2. Використання даних</strong><br>Дані використовуються лише для обробки замовлення і не передаються третім особам без згоди Покупця.</p><p><strong>3. Cookies</strong><br>Сайт може використовувати технічні cookies для коректної роботи. Дані cookies не містять особистої інформації.</p><p><strong>4. Зберігання даних</strong><br>Електронна адреса зберігається для можливості повторного надсилання матеріалів у разі технічних проблем.</p><p><strong>5. Ваші права</strong><br>Ви маєте право запросити видалення ваших даних, надіславши запит на контактну електронну адресу.</p><p><strong>6. Контакт</strong><br>З питань конфіденційності звертайтесь у Telegram: @startamazon</p>'
+  }
+};
+function openModal(type) {
+  document.getElementById('modal-title').textContent = modalContent[type].title;
+  document.getElementById('modal-body').innerHTML = modalContent[type].body;
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
+
+// TOUCH SWIPE — виправлений баг (від Cursor, без зайвої умови)
+var touchStartX = 0;
+track.addEventListener('touchstart', function(e) {
+  touchStartX = e.changedTouches[0].clientX;
+}, { passive: true });
+track.addEventListener('touchend', function(e) {
+  var diff = touchStartX - e.changedTouches[0].clientX;
+  if (diff > 50) goTo(current + 1);
+  else if (diff < -50) goTo(current - 1);
+}, { passive: true });
+
+// FAQ
+document.querySelectorAll('.faq-trigger').forEach(function(t) {
+  t.addEventListener('click', function() {
+    var item = t.closest('.faq-item'), open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+    if (!open) item.classList.add('open');
+  });
+});
+
+// CONFETTI
+var cc = document.getElementById('confetti-canvas');
+var ctx2 = cc.getContext('2d');
+cc.width = window.innerWidth; cc.height = window.innerHeight;
+window.addEventListener('resize', function() { cc.width = window.innerWidth; cc.height = window.innerHeight; });
+var pieces = [];
+var COLS = ['#F0B429','#f7c95a','#fde68a','#fff','#fbbf24'];
+function spawn(x, y) {
+  for (var i = 0; i < 80; i++) {
+    pieces.push({ x: x, y: y, vx: (Math.random()-0.5)*13, vy: (Math.random()-0.85)*14, size: 4+Math.random()*6, color: COLS[Math.floor(Math.random()*COLS.length)], rot: Math.random()*360, rotS: (Math.random()-0.5)*8, grav: 0.4+Math.random()*0.25, alpha: 1, rect: Math.random()>0.4 });
+  }
+}
+function drawConfetti() {
+  ctx2.clearRect(0, 0, cc.width, cc.height);
+  pieces = pieces.filter(function(p) { return p.alpha > 0.03; });
+  pieces.forEach(function(p) {
+    p.x += p.vx; p.y += p.vy; p.vy += p.grav; p.vx *= 0.986; p.rot += p.rotS; p.alpha -= 0.014;
+    ctx2.save();
+    ctx2.globalAlpha = Math.max(0, p.alpha);
+    ctx2.fillStyle = p.color;
+    ctx2.translate(p.x, p.y);
+    ctx2.rotate(p.rot * Math.PI / 180);
+    if (p.rect) { ctx2.fillRect(-p.size/2, -p.size/4, p.size, p.size/2); }
+    else { ctx2.beginPath(); ctx2.arc(0, 0, p.size/2.5, 0, Math.PI*2); ctx2.fill(); }
+    ctx2.restore();
+  });
+  if (pieces.length) requestAnimationFrame(drawConfetti);
+  else ctx2.clearRect(0, 0, cc.width, cc.height);
+}
+document.getElementById('btn-buy').addEventListener('click', function(e) {
+  spawn(e.clientX, e.clientY); drawConfetti();
+});
+</script>
+<script>window.addEventListener("load",function(){window.scrollTo(0,0);if(window.location.hash)history.replaceState(null,"",window.location.pathname);});</script>
+</body>
+</html>
